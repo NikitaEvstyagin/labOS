@@ -1,0 +1,6 @@
+hello
+bar
+foo
+bar
+hello
+foo
